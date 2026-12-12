@@ -17,8 +17,8 @@ An AVR microcontroller project that reads an MQ-135 gas sensor and shows the rea
 - SPI EEPROM (simulation) / SD card module (hardware)
 
 ## Repository structure
-- simulation – Proteus code and circuit screensho
-- hardware – hardware code and prototype photo
+- `simulation/` – Proteus code and circuit screensho
+- `hardware/` – hardware code and prototype photo
 
 ## Simulation
 ![Proteus simulation](simulation/simulation.png)
